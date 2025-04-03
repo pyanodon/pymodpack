@@ -38,8 +38,7 @@
         "! wret-beacon-rebalance-mod",
         "! BigBags",
         "! ResearchFog",
-        "! omnimatter_energy",
-        "! space-age"
+        "! omnimatter_energy"
     ],
     "package": {
         "ignore": [],
